@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+<defs>
+  <linearGradient id="shield" x1="5%" y1="5%" x2="70%" y2="100%">
+    <stop offset="0" stop-color="#58ECC6"/>
+    <stop offset="0.5" stop-color="#09C7B2"/>
+    <stop offset="1" stop-color="#03839E"/>
+  </linearGradient>
+  <linearGradient id="shadow" x1="0%" y1="0%" x2="100%" y2="95%">
+    <stop offset="0" stop-color="#018DB7"/>
+    <stop offset="1" stop-color="#046FC0"/>
+  </linearGradient>
+  <linearGradient id="plus" x1="20%" y1="10%" x2="80%" y2="100%">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="1" stop-color="#D1FAFF"/>
+  </linearGradient>
+</defs>
+<path fill="url(#shield)" d="M43 4Q48 2 53 4L83 15Q88 17 88 22V39Q88 73 52 92Q48 94 44 92Q8 73 8 39V22Q8 17 13 15Z"/>
+<path fill="url(#shadow)" opacity=".6" d="M48 4L83 15Q88 17 88 22V39Q88 73 52 92L48 93Z"/>
+<path d="M87 42Q85 71 55 90L39 61L26 48L54 24L71 40Z" fill="#054988" opacity=".19"/>
+<path d="M40 27Q40 22 45 22H51Q56 22 56 27V36H66Q71 36 71 41V47Q71 52 66 52H56V62Q56 67 51 67H45Q40 67 40 62V52H30Q25 52 25 47V41Q25 36 30 36H40Z" fill="url(#plus)"/>
+</svg>

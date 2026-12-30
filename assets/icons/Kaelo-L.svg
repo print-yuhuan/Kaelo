@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+<defs>
+  <linearGradient id="wing" x1="12%" y1="0%" x2="60%" y2="95%">
+    <stop offset="0" stop-color="#70EDD9"/>
+    <stop offset="0.5" stop-color="#13D5C4"/>
+    <stop offset="1" stop-color="#0288BD"/>
+  </linearGradient>
+  <linearGradient id="body" x1="15%" y1="18%" x2="82%" y2="95%">
+    <stop offset="0" stop-color="#69D8FF"/>
+    <stop offset="0.5" stop-color="#3188FF"/>
+    <stop offset="1" stop-color="#2540DB"/>
+  </linearGradient>
+  <linearGradient id="tail" x1="0%" y1="0%" x2="64%" y2="100%">
+    <stop offset="0" stop-color="#2184F4"/>
+    <stop offset="1" stop-color="#2532BD"/>
+  </linearGradient>
+  <linearGradient id="beak" x1="3%" y1="50%" x2="95%" y2="50%">
+    <stop offset="0" stop-color="#0E9EDE"/>
+    <stop offset="1" stop-color="#1957DC"/>
+  </linearGradient>
+</defs>
+<path d="M57 46L68 22Q70 17 75 17H91Q96 17 92 21L77 34L69 57Z" fill="url(#beak)"/>
+<path d="M33 56L7 86Q4 90 10 89L53 75L64 52Z" fill="url(#tail)"/>
+<path d="M37 56L13 11Q11 6 16 8L59 34L69 57L53 75Z" fill="url(#wing)"/>
+<path d="M4 30Q0 26 6 27L69 57L53 75Z" fill="url(#body)"/>
+<path d="M77 34L69 57L53 75L57 46Z" fill="url(#body)"/>
+</svg>
